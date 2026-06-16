@@ -1,0 +1,10 @@
+ ⚠ Attempted to load @next/swc-win32-x64-msvc, but an error occurred: A dynamic link library (DLL) initialization routine failed.
+\\?\C:\Users\ilumi\Desktop\En\Afipe\Hotsite-Paternidade-de-Deus-02\node_modules\@next\swc-win32-x64-msvc\next-swc.win32-x64-msvc.node
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename 'C:\Users\ilumi\Desktop\En\Afipe\Hotsite-Paternidade-de-Deus-02\.next\cache\webpack\client-development\5.pack.gz_' -> 'C:\Users\ilumi\Desktop\En\Afipe\Hotsite-Paternidade-de-Deus-02\.next\cache\webpack\client-development\5.pack.gz'
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename 'C:\Users\ilumi\Desktop\En\Afipe\Hotsite-Paternidade-de-Deus-02\.next\cache\webpack\server-development\4.pack.gz_' -> 'C:\Users\ilumi\Desktop\En\Afipe\Hotsite-Paternidade-de-Deus-02\.next\cache\webpack\server-development\4.pack.gz'
+ ⨯ SyntaxError: Unexpected non-whitespace character after JSON at position 4 (line 1 column 5)
+    at JSON.parse (<anonymous>) {
+  page: '/'
+}
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename 'C:\Users\ilumi\Desktop\En\Afipe\Hotsite-Paternidade-de-Deus-02\.next\cache\webpack\server-development\1.pack.gz_' -> 'C:\Users\ilumi\Desktop\En\Afipe\Hotsite-Paternidade-de-Deus-02\.next\cache\webpack\server-development\1.pack.gz'
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename 'C:\Users\ilumi\Desktop\En\Afipe\Hotsite-Paternidade-de-Deus-02\.next\cache\webpack\server-development\0.pack.gz_' -> 'C:\Users\ilumi\Desktop\En\Afipe\Hotsite-Paternidade-de-Deus-02\.next\cache\webpack\server-development\0.pack.gz'

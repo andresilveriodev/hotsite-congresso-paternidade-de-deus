@@ -1,0 +1,90 @@
+
+> hotsite-paternidade-de-deus@1.0.0 dev
+> next dev --hostname 127.0.0.1 --port 3000
+
+   ▲ Next.js 15.5.19
+   - Local:        http://127.0.0.1:3000
+   - Network:      http://127.0.0.1:3000
+
+ ✓ Starting...
+ ✓ Ready in 8.6s
+ ○ Compiling / ...
+ ✓ Compiled / in 18.8s (544 modules)
+ GET / 200 in 22012ms
+ ✓ Compiled in 2.6s (530 modules)
+ GET / 200 in 981ms
+ ✓ Compiled in 2.7s (544 modules)
+ GET / 200 in 885ms
+ GET / 200 in 201ms
+ ✓ Compiled in 886ms (544 modules)
+ GET / 200 in 400ms
+ ✓ Compiled in 14.9s (544 modules)
+ GET / 200 in 3013ms
+ ✓ Compiled in 2.4s (544 modules)
+ GET / 200 in 470ms
+ ✓ Compiled in 376ms (544 modules)
+ GET / 200 in 152ms
+ ✓ Compiled in 347ms (544 modules)
+ GET / 200 in 149ms
+ ✓ Compiled in 893ms (544 modules)
+ GET / 200 in 706ms
+ ✓ Compiled in 326ms (217 modules)
+ ✓ Compiled in 1403ms (530 modules)
+ ✓ Compiled in 858ms (532 modules)
+ ✓ Compiled in 438ms (546 modules)
+ GET / 200 in 406ms
+ ✓ Compiled in 501ms (546 modules)
+ GET / 200 in 338ms
+ ✓ Compiled in 495ms (546 modules)
+ GET / 200 in 228ms
+ ✓ Compiled in 323ms (546 modules)
+ GET / 200 in 358ms
+ ✓ Compiled in 266ms (546 modules)
+ GET / 200 in 135ms
+ ✓ Compiled in 387ms (546 modules)
+ GET / 200 in 276ms
+ ✓ Compiled in 286ms (546 modules)
+ GET / 200 in 130ms
+ ✓ Compiled in 388ms (546 modules)
+ GET / 200 in 172ms
+ ✓ Compiled in 302ms (546 modules)
+ GET / 200 in 257ms
+ ✓ Compiled in 551ms (546 modules)
+ GET / 200 in 185ms
+ ✓ Compiled in 674ms (546 modules)
+ GET / 200 in 279ms
+ ✓ Compiled in 471ms (546 modules)
+ GET / 200 in 459ms
+ ✓ Compiled in 649ms (546 modules)
+ GET / 200 in 372ms
+ ✓ Compiled in 436ms (546 modules)
+ GET / 200 in 295ms
+ ✓ Compiled in 459ms (546 modules)
+ GET / 200 in 201ms
+ ✓ Compiled in 330ms (546 modules)
+ GET / 200 in 231ms
+ ✓ Compiled in 350ms (546 modules)
+ GET / 200 in 235ms
+ ✓ Compiled in 274ms (546 modules)
+ GET / 200 in 180ms
+ ✓ Compiled in 387ms (546 modules)
+ GET / 200 in 251ms
+ ✓ Compiled in 358ms (546 modules)
+ GET / 200 in 210ms
+ ✓ Compiled in 626ms (546 modules)
+ GET / 200 in 218ms
+ ✓ Compiled in 502ms (546 modules)
+ GET / 200 in 178ms
+ ✓ Compiled in 526ms (546 modules)
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 4.7s (879 modules)
+ GET / 500 in 6647ms
+ GET / 200 in 321ms
+ GET / 200 in 65ms
+ GET / 200 in 770ms
+ ✓ Compiled in 857ms (797 modules)
+ GET / 200 in 580ms
+ ✓ Compiled in 773ms (797 modules)
+ GET / 200 in 480ms
+ ✓ Compiled in 402ms (797 modules)
+ GET / 200 in 167ms
